@@ -40,4 +40,5 @@
 
 5. Fill `category` with a desired notification's category. 
 
+6. Press execute
 
