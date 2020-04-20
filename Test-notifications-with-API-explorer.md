@@ -1,35 +1,43 @@
-Open https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages/send
+1. Open https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages/send
 
-Fill `parent` with `projects/letsopen-co`
+2. Fill `parent` with `projects/letsopen-co`
 
-Fill `Request body` with 
+3. Fill `Request body` with: 
 
-> "message": {
->     "notification": {
->       "title": "You need 3 friends on Open to chat",
->       "body": "For anonymity, bla-bla-bla"
->     },
->     "data": {
->       "action": "openInviteContacts"
->     },
->     "token": "ejiH3Yt0KkYRjkkTjNY7H6:APA91bF0Kt2Wgj-1M5PC6eYl1JR8lfgerB11K7qsHSAGG0eKNBOwAwTzUlYaBXd1jNV370sq1Mqo5qA8VsXEwvVEM3sNkGqpJ6m_G50Kf07-oZM0qiRvTccLSL7LHZcFc8lKB_Vx-7I-",
->     "fcmOptions": {
->       "analyticsLabel": "activation_24h"
->     },
->     "apns": {
->       "headers": {
->         "apns-priority": "10"
->       },
->       "payload": {
->         "aps": {
->           "category": "startNewConversation"
->         }
->       }
->     },
->     "android": {
->       "priority": "HIGH",
->       "notification": {
->         "channelId": "General updates"
->       }
->     }
->   }
+```
+"message": {
+    "notification": {
+      "title": "Testing notifications",
+      "body": "Hey, look at this notification!"
+    },
+    "data": {
+      "action": "openInviteContacts"
+    },
+    "token": "PUT_YOUR_FCM_TOKEN_HERE",
+    "fcmOptions": {
+      "analyticsLabel": "activation_24h"
+    },
+    "apns": {
+      "headers": {
+        "apns-priority": "10"
+      },
+      "payload": {
+        "aps": {
+          "category": "startNewConversation"
+        }
+      }
+    },
+    "android": {
+      "priority": "HIGH",
+      "notification": {
+        "channelId": "General updates"
+      }
+    }
+  }
+```
+
+4. Fill `token` with you `fcmToken` from `user` model. 
+
+5. Fill `category` with a desired notification's category. 
+
+
