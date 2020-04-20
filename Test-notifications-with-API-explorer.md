@@ -2,7 +2,7 @@
 
 2. Fill `parent` with `projects/letsopen-co`
 
-3. Fill `Request body` with, put the JSON bellow between initial `{}` brackets: 
+3. Fill `Request body`, put the JSON bellow between initial `{}` brackets: 
 
 ```
 "message": {
